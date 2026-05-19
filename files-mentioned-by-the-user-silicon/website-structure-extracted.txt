@@ -1,0 +1,377 @@
+SILICON X
+Business Transformation Company
+Website Structure & Content Design Document
+Version 1.0  |  May 2026
+Prepared for: Silicon X Internal Team
+Table of Contents
+Table of Contents1
+1. Document Overview1
+1.1  Company Profile1
+1.2  Navigation Structure1
+2. Page-by-Page Structure1
+2.1  Home Page  (/)1
+2.2  Services1
+2.2.1  Workflow Automation  (/services/workflow-automation)1
+2.2.2  Data Analytics & Intelligence Dashboards  (/services/data-analytics)1
+2.2.3  ITSM Compliance  (/services/itsm-compliance)1
+2.3  Industries  (/industries)1
+2.4  Case Studies  (/case-studies)1
+Individual Case Study Page Structure1
+2.5  About Silicon X  (/about)1
+2.6  Resources / Blog  (/resources)1
+2.7  Contact  (/contact)1
+3. SEO & Technical Recommendations1
+3.1  Priority SEO Keywords (Thai Market)1
+3.2  Technical Stack Recommendations1
+4. Pre-Launch Content Checklist1
+5. Sitemap Summary1
+1. Document Overview
+This document defines the complete website structure for Silicon X — a business transformation company based in Thailand. It covers every page, its purpose, target audience, key sections, and content recommendations.
+The website's primary goal is brand credibility. Every page is designed to give Thai enterprises, SMEs, and government agencies confidence that Silicon X has the expertise, track record, and methodology to deliver real transformation.
+1.1  Company Profile
+Attribute
+Detail
+Company Name
+Silicon X
+Category
+Business Transformation Consulting
+Headquarters
+Bangkok, Thailand
+Core Services
+Workflow Automation, Data Analytics & Intelligence Dashboards, ITSM Compliance
+Target Audiences
+Thai Enterprise (Large Corps), SME, Government & Public Sector
+Website Goal
+Brand credibility — establish Silicon X as a trusted transformation partner
+Tone
+Professional, precise, results-focused
+Languages
+English (primary) + Thai (secondary pages or toggle)
+1.2  Navigation Structure
+The top-level navigation contains 7 items. Sub-pages live under Services and Industries. The structure keeps the user path short: land → trust → explore service → contact.
+Top Navigation
+Home  |  Services  |  Industries  |  Case Studies  |  About Us  |  Resources  |  Contact
+2. Page-by-Page Structure
+2.1  Home Page  (/)
+Purpose: First impression and trust signal — visitors must understand what Silicon X does and feel confident in under 10 seconds.
+Section
+Content / Copy Direction
+Notes
+Hero Banner
+Headline: "Transform How Thailand Works" Sub-headline: Silicon X partners with enterprises, SMEs, and government to automate processes, visualize data, and achieve ITSM compliance. CTA: [Get a Consultation]  [Our Services]
+Full-width, dark navy background. Keep headline under 6 words. Two CTA buttons.
+Services Overview
+3 cards — one per service: • Workflow Automation • Intelligence Dashboards • ITSM Compliance Each card: icon, 2-line description, [Learn More] link
+Use brand icons. Cards link to individual service pages.
+Trust Numbers Bar
+4 stats side by side: • 50+ Projects Delivered • 30+ Enterprise Clients • 3 Core Service Pillars • 100% Thailand-Based Team (Adjust numbers to actuals)
+High visual contrast. Primary blue background, white text.
+Industries We Serve
+3 panels: Enterprise & Corporate | SME | Government & Public Sector Brief 2-line description per panel + [Explore] link
+Cards link to /industries/* pages.
+Featured Case Studies
+2–3 case study cards: Company type + service used + key result metric Example: "Reduced approval cycle from 5 days to 4 hours — via workflow automation"
+Use real metrics when available. Avoid vague language.
+Partners & Certifications
+Logo row: technology partners (Microsoft, ServiceNow, etc.) + any industry certifications
+Logos add instant credibility for enterprise and government buyers.
+Client Logo Bar
+Row of anonymized or named client logos (with permission)
+If logos unavailable, use industry badges instead.
+CTA Banner
+"Ready to start your transformation?" + [Contact Us] button
+Periwinkle or deep navy background.
+2.2  Services
+Parent page (/services) shows all 3 services with a brief intro. Each service has its own dedicated sub-page.
+2.2.1  Workflow Automation  (/services/workflow-automation)
+Audience: Operations managers, IT leads, and COOs at enterprises and SMEs drowning in manual, repetitive tasks.
+Section
+Content / Copy Direction
+Page Hero
+Headline: "Stop Running Your Business on Email and Spreadsheets" Sub: We map, redesign, and automate your workflows using no-code/low-code tools and RPA — so your team focuses on work that matters.
+What We Do
+4 capability blocks: • Process Mapping & Analysis • RPA (Robotic Process Automation) • No-Code / Low-Code Integration (Power Automate, Zapier, Make) • Microsoft 365 & Google Workspace Automation
+Platforms & Tools
+Logo grid: Microsoft Power Automate, Zapier, Make (Integromat), UiPath, Automation Anywhere, Google Workspace, ServiceNow
+Our Engagement Model
+4-step process visual: 1. Discover (process audit) 2. Design (workflow blueprint) 3. Build (automation build + test) 4. Deploy & Support
+Outcomes You Can Expect
+Stat cards: • 60–80% reduction in manual processing time • ROI visible within 90 days • Zero-downtime deployment methodology
+Related Case Studies
+2 case study cards filtered to automation projects
+CTA
+"Map your first workflow — free 1-hour consultation" + [Book Now]
+2.2.2  Data Analytics & Intelligence Dashboards  (/services/data-analytics)
+Audience: CEOs, CFOs, and analytics leads who need real-time visibility to make decisions faster.
+Section
+Content / Copy Direction
+Page Hero
+Headline: "Your Data Already Has the Answers — We Make Them Visible" Sub: We design and build executive-ready dashboards that turn raw data into daily decisions.
+What We Do
+5 capability blocks: • KPI Framework Design • Power BI Dashboard Development (including DAX) • Data Modeling & ETL • Real-Time Reporting • Scenario Planning (Best / Base / Worst Case)
+Platforms & Tools
+Logo grid: Microsoft Power BI, SQL Server, Python, Azure, Excel, Google Looker Studio
+Dashboard Gallery
+3 thumbnail screenshots (anonymized): Executive KPI dashboard, Sales performance dashboard, Operations tracker
+Use Cases by Industry
+Cards: Retail operations | Manufacturing SCM | Government KPI reporting | Finance variance analysis
+Our Methodology
+5 steps: Define KPIs → Connect data sources → Model & clean → Build dashboard → Train & handover
+CTA
+"See what your data can show you — request a demo dashboard" + [Request Demo]
+2.2.3  ITSM Compliance  (/services/itsm-compliance)
+Audience: IT directors and compliance officers at enterprises and government agencies needing audit-ready ITSM processes.
+Section
+Content / Copy Direction
+Page Hero
+Headline: "ITSM Done Right — From Policy to Practice" Sub: We implement ITIL-aligned service management frameworks that pass audits and actually work day-to-day.
+What We Do
+5 capability blocks: • ITIL 4 Framework Implementation • ServiceNow & Jira Service Management Setup • SLA Design & Monitoring • Change & Incident Management • ISO/IEC 20000 Readiness
+Standards & Frameworks
+Badge row: ITIL 4, ISO/IEC 20000, ServiceNow Partner, Jira Service Management
+Implementation Process
+4-phase timeline: Phase 1: Assessment & Gap Analysis Phase 2: Framework Design Phase 3: Tool Configuration & Training Phase 4: Go-Live & Continuous Improvement
+Why It Matters for Gov & Enterprise
+Callout: Government agencies and listed companies face increasing audit requirements. A properly implemented ITSM framework reduces audit risk and improves service delivery SLAs.
+CTA
+"Get an ITSM readiness assessment" + [Book Assessment]
+2.3  Industries  (/industries)
+Purpose: Show audience-specific relevance. Each visitor should see their own context reflected — their problems, their language, their compliance requirements.
+Sub-Page
+URL
+Key Content Direction
+Enterprise & Corporate
+/industries/enterprise
+Focus: Scale, governance, ERP integration, enterprise-grade security. Pain points: siloed systems, slow approvals, compliance pressure. Social proof: case studies from large Thai corporations.
+SME
+/industries/sme
+Focus: Cost-efficiency, fast ROI, no-code tools, small IT team friendly. Pain points: manual processes, no real-time data, growing pains. Tone: practical and direct — SME owners are busy.
+Government & Public Sector
+/industries/government
+Focus: ITSM compliance, audit trails, PDPA compliance, secure infrastructure. Pain points: legacy systems, reporting to multiple stakeholders. Tone: formal, certifications prominent.
+Content Note per Industry Page
+Each industry page follows the same structure: Hero (problem statement) → How Silicon X helps → Relevant services → 1–2 case studies → CTA. Reuse service components, swap the framing.
+2.4  Case Studies  (/case-studies)
+Purpose: The single most important credibility page. Real outcomes beat any marketing copy. Prioritize this content.
+The case studies listing page shows filterable cards by service type and industry. Each card shows: Client type, Service used, and the single most impressive metric (e.g., "Approval time cut from 5 days to 4 hours").
+Individual Case Study Page Structure
+Block
+Content
+Client Context
+Industry, company size, location (anonymize name if needed)
+The Challenge
+2–3 sentences: What was broken or slow or risky before Silicon X?
+Our Approach
+What Silicon X did — services used, tools deployed, timeline
+The Outcome
+Hard metrics: time saved, cost reduced, SLA improvement, audit result
+Key Metrics Banner
+3–4 stats highlighted: e.g., 70% faster approvals | 3-month ROI | Zero audit findings
+Testimonial (if available)
+Direct quote from the client contact
+Related Services
+Links to the services used in this case study
+Priority Action
+Build at least 3 case studies before launch — one per service area. Use real client data wherever possible. Even one specific number (e.g., "saved 120 hours/month") is more persuasive than ten paragraphs of copy.
+2.5  About Silicon X  (/about)
+Purpose: Build human trust. Enterprise and government buyers want to know who they are hiring — the team, the values, the certifications.
+Section
+Content Direction
+Company Story
+3–4 paragraphs: Why Silicon X was founded, what gap we saw in the Thai market, what we stand for. Keep it honest — no corporate clichés.
+Mission & Vision
+Mission: One focused sentence on what Silicon X does every day. Vision: One sentence on what Thai businesses look like after transformation.
+Our Approach / Methodology
+Describe the Silicon X delivery method — how engagements work, what makes the approach different. Specific is better than vague.
+Leadership Team
+Photo + name + title + 2-line bio per person. Show the expertise behind the company name.
+Certifications & Partnerships
+List all relevant certifications (ITIL, Microsoft partner status, etc.) with badge images. These are non-negotiable for government clients.
+Careers (optional)
+Brief section if Silicon X is hiring. Links to open positions or an email to apply.
+2.6  Resources / Blog  (/resources)
+Purpose: Demonstrate expertise and support SEO. Government and enterprise buyers research extensively before contacting — this content keeps Silicon X visible during that research phase.
+Content Type
+Examples
+Frequency
+Articles / Blog Posts
+"5 Signs Your Approval Workflow Is Killing Productivity" "ITIL 4 vs ITIL 3 — What Thai IT Teams Need to Know" "Power BI vs Looker Studio for Thai SMEs"
+Bi-weekly minimum for SEO traction
+Guides & Whitepapers
+"The SME Guide to Workflow Automation in Thailand" "ITSM Compliance Checklist for Thai Government Agencies"
+Quarterly — gated with email capture for lead gen
+Webinar Recordings
+Recorded sessions on automation, dashboard design, ITSM topics
+As available
+Case Study Downloads
+PDF versions of case studies
+On-demand — gated or ungated
+2.7  Contact  (/contact)
+Purpose: Remove all friction from the inquiry process. The fewer steps to reach Silicon X, the better.
+Element
+Specification
+Contact Form Fields
+Name, Company, Job Title, Email, Phone, Service Interest (dropdown), Message, [Submit]
+Response Time Promise
+"We respond within 1 business day" — visible above the form
+Office Location
+Bangkok address + embedded Google Map
+Phone & Email
+Direct number + email address (not a contact@ alias — use a real name if possible)
+LINE OA
+QR code + LINE OA handle (essential for Thai market — many enterprise buyers prefer LINE)
+LinkedIn & Social
+Company LinkedIn, Facebook (relevant for Thai SME market)
+Alternative CTA
+"Not ready to talk yet? Download our capability deck" + [Download PDF]
+3. SEO & Technical Recommendations
+3.1  Priority SEO Keywords (Thai Market)
+Target these keyword clusters across page titles, H1s, and meta descriptions:
+Cluster
+Target Keywords
+Primary Page
+Workflow Automation
+workflow automation Thailand, business process automation Thai SME, Power Automate consultant Bangkok
+/services/workflow-automation
+Data Dashboard
+Power BI consultant Thailand, executive dashboard Bangkok, data analytics Thai enterprise
+/services/data-analytics
+ITSM Compliance
+ITSM Thailand, ITIL consultant Bangkok, ISO 20000 Thailand, ServiceNow implementation Thailand
+/services/itsm-compliance
+Brand / Company
+business transformation company Thailand, digital transformation consultant Bangkok, Silicon X
+/, /about
+Government
+IT compliance government Thailand, PDPA compliance ITSM, government digital transformation
+/industries/government
+3.2  Technical Stack Recommendations
+Requirement
+Recommendation
+Reason
+CMS
+WordPress (with Elementor Pro) or Webflow
+Fast to build, easy for marketing team to update content. Both support Thai language.
+Thai Language
+Add /th/* URL structure for Thai pages or use a language toggle
+Government and SME buyers often prefer Thai content.
+Forms
+HubSpot Forms or Typeform embedded
+Tracks leads automatically. HubSpot also handles the follow-up email.
+Analytics
+Google Analytics 4 + Microsoft Clarity (heatmaps)
+GA4 for traffic data. Clarity shows where users drop off on key pages.
+Hosting
+Cloudflare + AWS or Vercel
+Fast load times in Thailand. Page speed directly affects Google ranking.
+SSL & Security
+HTTPS required, CSP headers
+Non-negotiable for government buyers — they will check.
+LINE OA Integration
+LINE Notify or Chat Plugin widget
+Add LINE chat widget to Contact page and CTA banners.
+4. Pre-Launch Content Checklist
+These are the minimum content requirements before Silicon X should launch the website publicly. Missing any of these will undermine credibility with enterprise and government audiences.
+Item
+Status
+Priority
+Hero copy and tagline finalized
+Pending
+Critical
+3 case studies written (one per service)
+Pending
+Critical
+All service page content written and reviewed
+Pending
+Critical
+Leadership team bios and photos ready
+Pending
+Critical
+Certifications and partner logos collected
+Pending
+Critical
+Contact form connected and tested
+Pending
+Critical
+LINE OA set up and QR code generated
+Pending
+High
+Google Analytics 4 configured
+Pending
+High
+Client logo bar approved by clients
+Pending
+High
+Mobile responsiveness tested on iOS and Android
+Pending
+High
+Thai language version (at least homepage)
+Pending
+Medium
+First 2 blog posts published
+Pending
+Medium
+Capability deck PDF created for download
+Pending
+Medium
+Google My Business listing set up (Bangkok)
+Pending
+Medium
+Meta descriptions written for all pages
+Pending
+Medium
+5. Sitemap Summary
+Page
+URL
+Priority
+Home
+/
+Critical
+Services (parent)
+/services
+Critical
+Workflow Automation
+/services/workflow-automation
+Critical
+Data Analytics & Intelligence Dashboards
+/services/data-analytics
+Critical
+ITSM Compliance
+/services/itsm-compliance
+Critical
+Industries (parent)
+/industries
+High
+Enterprise & Corporate
+/industries/enterprise
+High
+SME
+/industries/sme
+High
+Government & Public Sector
+/industries/government
+High
+Case Studies (listing)
+/case-studies
+Critical
+Case Study (individual)
+/case-studies/[slug]
+Critical
+About Silicon X
+/about
+High
+Resources / Blog (listing)
+/resources
+Medium
+Blog Post (individual)
+/resources/[slug]
+Medium
+Contact
+/contact
+Critical
+Privacy Policy
+/privacy-policy
+Required
+Terms of Service
+/terms
+Required
